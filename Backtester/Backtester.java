@@ -82,7 +82,7 @@ public class Backtester {
         if (holding) {
             cash = shares*data.get(data.size() - 1).getClose(); //Cash is the shares times the price of yesterdays close
         }
-
+        System.out.println("Final Value: " + cash);
     }
 
 }
