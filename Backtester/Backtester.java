@@ -22,7 +22,7 @@ public class Backtester {
         while (reader.hasNextLine()) {        // keeps going until no lines are left
             String line = reader.nextLine();  
             if (line.length() > 0) {          
-                String[] parts = line.split(",");    // Splits the date and name into two where "," is.       
+                String[] parts = line.split(",");    // Splits the date and close into two where "," is.       
                 String date = parts[0];              // Date is now the 0th index
                 double close = Double.parseDouble(parts[1]); //Very difficult. Used google to figure out how to do this.
                 data.add(new PriceDay (date,close));
