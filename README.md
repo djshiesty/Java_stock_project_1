@@ -5,7 +5,7 @@
 ## How to Run
 1. In Google Sheets, enter `=GOOGLEFINANCE([security name],"close",DATE(2015,1,1),TODAY(),"DAILY")` and download it as a CSV (Done for you in the repo)
 2. Put the CSV in the project's root folder.
-3. Run `Main.java` and enter the file name (`[].csv`), then the short and long moving-average windows tou would prefer.
+3. Run `Main.java` and enter the file name (`[file name].csv`), then the short and long moving-average windows tou would prefer.
 
 It prints every buy and sell, then a report comparing the strategy to buy-and-hold.
 
@@ -36,7 +36,10 @@ The program made 5 trades, and had a 60% win rate. The drawdowns match because t
 - **Debugging my code** This was especially difficult
 
 ## Limitations and Next Steps
-Prices exclude dividends and fees; dividends would make buy-and-hold look even better, manipulating or skewing the data. Because moving averages are known to lag, the strategy reacts after crashes, not before. Next: more rules (like RSI), fees, charts, and live data, and maybe pricing options or derivatives (generally).
+1. The Prices exclude dividends and fees, which would manipulate/skew the data
+2. Because Moving Averages are known to lag behind Sharp crashes, the strategy reacts after the jump and not before.
+3. The code is not scalable until I re-edit Backtester.java and add more complexity to the project. For example, with the startup idea, it could have been better programmed to handle changes in code or new additions.
+4. Next: More rules (like RSI), fees, charts, and live data, and maybe pricing options or derivatives (generally), with other Quantitative methods.
 
 ## Source usage
 - **Google:** Helped figure out ArrayLists in trading stocks for Java.
